@@ -4,13 +4,12 @@
 
 [![CI](https://img.shields.io/github/actions/workflow/status/eramitgupta/laravel-rust-disposable-email/ci.yml?branch=main&label=CI)](https://github.com/eramitgupta/laravel-rust-disposable-email/actions/workflows/ci.yml)
 [![Crates.io](https://img.shields.io/crates/v/laravel-rust-disposable-email)](https://crates.io/crates/laravel-rust-disposable-email)
-[![docs.rs](https://img.shields.io/docsrs/laravel-rust-disposable-email)](https://docs.rs/laravel-rust-disposable-email)
 [![Rust 1.99+](https://img.shields.io/crates/msrv/laravel-rust-disposable-email)](https://github.com/eramitgupta/laravel-rust-disposable-email/blob/main/Cargo.toml)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](https://github.com/eramitgupta/laravel-rust-disposable-email/blob/main/LICENSE.md)
 
 Detect and block temporary, disposable and throwaway email addresses. The crate ships with 3,759 known disposable domains and syncs about 149,000 more from the daily [Disposable Email Blocklist](https://github.com/eramitgupta/disposable-email). Every check runs on your server against local lists: no external API, no API key.
 
-**[Documentation](https://erag.in/laravel-rust-disposable-email/)** · [crates.io](https://crates.io/crates/laravel-rust-disposable-email) · [docs.rs](https://docs.rs/laravel-rust-disposable-email) · [Changelog](https://github.com/eramitgupta/laravel-rust-disposable-email/blob/main/CHANGELOG.md)
+**[Documentation](https://erag.in/laravel-rust-disposable-email/)** · [crates.io](https://crates.io/crates/laravel-rust-disposable-email) · [Changelog](https://github.com/eramitgupta/laravel-rust-disposable-email/blob/main/CHANGELOG.md)
 
 ## Features
 
@@ -25,7 +24,7 @@ Detect and block temporary, disposable and throwaway email addresses. The crate 
 ## Requirements
 
 - Rust 1.99 or newer
-- A Laravel for Rust application on `laravel-rust` 0.1
+- A Laravel for Rust application on `laravel-rust` 0.2
 
 ## Installation
 

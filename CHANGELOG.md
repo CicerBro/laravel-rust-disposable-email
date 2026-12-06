@@ -4,6 +4,21 @@ All notable changes to `laravel-rust-disposable-email` will be documented in thi
 
 ## Unreleased
 
+## 0.2.0 - 2026-12-06
+
+### Changed
+
+- **Breaking:** requires Laravel for Rust 0.2 (`laravel-rust` 0.2). Applications still on `laravel-rust` 0.1 keep using 0.1.1. The package's API, configuration and behaviour are unchanged: it doesn't use `laravel::db::migrations!`, the one API that 0.2 changed.
+
+### Upgrading
+
+1. Upgrade your application to `laravel-rust` 0.2 first, with the [Laravel for Rust upgrade guide](https://github.com/laravel/rust-framework/blob/0.x/docs/upgrade.md).
+2. Change the package's version in `Cargo.toml` to `"0.2"`, or run `cargo add laravel-rust-disposable-email@0.2`. No code, configuration or list file changes are needed.
+
+### Documentation
+
+- The documentation link on crates.io now points to [erag.in/laravel-rust-disposable-email](https://erag.in/laravel-rust-disposable-email/), and the README no longer links to docs.rs.
+
 ## 0.1.1 - 2026-12-03
 
 ### Documentation
