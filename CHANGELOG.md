@@ -4,6 +4,17 @@ All notable changes to `laravel-rust-disposable-email` will be documented in thi
 
 ## Unreleased
 
+## 0.3.0 - 2026-12-10
+
+### Changed
+
+- **Breaking:** requires Laravel for Rust 0.3 (`laravel-rust` 0.3). Applications still on `laravel-rust` 0.2 keep using 0.2.0. The package's API, configuration and behaviour are unchanged: it uses neither the database API nor the CSRF response that 0.3 changed.
+
+### Upgrading
+
+1. Upgrade your application to `laravel-rust` 0.3 first, with the [Laravel for Rust upgrade guide](https://github.com/laravel/rust-framework/blob/0.x/docs/upgrade.md).
+2. Change the package's version in `Cargo.toml` to `"0.3"`, or run `cargo add laravel-rust-disposable-email@0.3`. No code, configuration or list file changes are needed.
+
 ## 0.2.0 - 2026-12-06
 
 ### Changed
